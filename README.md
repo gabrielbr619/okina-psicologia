@@ -14,6 +14,11 @@
 
 ## Sobre o projeto
 
+### [OKINA](https://okina.vercel.app)
+
+<img width="1838" height="942" alt="image" src="https://github.com/user-attachments/assets/d1cc5b89-96fb-4831-b2bf-5fce445d0eb9" />
+
+
 OKINA é um sistema web completo para clínicas de psicologia, desenvolvido do zero em um dia. A plataforma permite que pacientes agendem consultas online com qualquer profissional da clínica, enquanto os psicólogos gerenciam suas agendas e o administrador tem visão completa de toda a operação.
 
 O nome é inspirado na máscara *Okina* do teatro Noh japonês — símbolo de sabedoria e experiência.
